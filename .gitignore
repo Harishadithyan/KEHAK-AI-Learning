@@ -1,0 +1,4 @@
+.env
+Frontend/ai-tutor/node_modules/
+Backend/firebase-key.json
+firebase-key.json
